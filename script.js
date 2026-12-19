@@ -35,7 +35,6 @@ const promos = [
 ];
 
 const THEMES = {
-  ugol: { file: "style-ugol.css", title: "Уголь", color: "#141210" },
   balans: { file: "style-balans.css", title: "Баланс", color: "#11100f" },
   neon: { file: "style-neon.css", title: "Ночной неон", color: "#0d0705" },
   kraft: { file: "style-kraft.css", title: "Крафт", color: "#efe3c8" },
@@ -498,7 +497,7 @@ document.querySelectorAll(".theme-button").forEach(button => {
   button.addEventListener("click", () => applyTheme(button.dataset.theme, true));
 });
 
-let initialTheme = "ugol";
+let initialTheme = "balans";
 try {
   const saved = localStorage.getItem(STORAGE.theme);
   if (saved && THEMES[saved]) initialTheme = saved;
