@@ -1,26 +1,26 @@
-/* «На мангале» — меню, избранное, корзина-панель и переключение дизайнов. */
+﻿/* На мангале — меню, корзина, избранное и переключение стилей. */
 
 const products = [
-  { id: "sh1", name: "Шаурма с курицей", price: 300, cat: "shawarma", unit: "", keys: "курица курицей лаваш соус" },
-  { id: "sh2", name: "Шаурма со свининой", price: 300, cat: "shawarma", unit: "", keys: "свинина свининой лаваш соус" },
-  { id: "sh3", name: "Биг-шаурма с курицей", price: 550, cat: "shawarma", unit: "", keys: "курица курицей большая лаваш" },
-  { id: "sh4", name: "Хот-дог в лаваше (2 сосиски)", price: 250, cat: "shawarma", unit: "", keys: "сосиски хот-дог лаваш" },
-  { id: "sh5", name: "Шаурма с кавказским соусом", price: 300, cat: "shawarma", unit: "", keys: "соус кавказский лаваш" },
+  { id: "sh1", name: "Шаурма с курицей", price: 300, cat: "shawarma", unit: "", keys: "курица куриная люляша мясо" },
+  { id: "sh2", name: "Шаурма со свининой", price: 300, cat: "shawarma", unit: "", keys: "свинина свиная люляша мясо" },
+  { id: "sh3", name: "Мега-шаурма с курицей", price: 550, cat: "shawarma", unit: "", keys: "курица куриная большая люляша" },
+  { id: "sh4", name: "Хот-дог с люляшой (2 сосиски)", price: 250, cat: "shawarma", unit: "", keys: "сосиски хот-дог люляша" },
+  { id: "sh5", name: "Шаурма с говяжьей котлетой", price: 300, cat: "shawarma", unit: "", keys: "говядина говяжья люляша" },
 
-  { id: "gr1", name: "Свиная корейка", price: 200, cat: "grill", unit: "за 100 г", keys: "свинина свиная корейка мясо гриль" },
-  { id: "gr2", name: "Шашлык из свиной шеи", price: 250, cat: "grill", unit: "за 100 г", keys: "свинина шея шашлык мясо" },
-  { id: "gr3", name: "Шашлык в хлебе из свиной корейки", price: 1400, cat: "grill", unit: "", keys: "свинина корейка хлеб шашлык" },
-  { id: "gr4", name: "Шашлык в хлебе из свиной шеи", price: 1600, cat: "grill", unit: "", keys: "свинина шея хлеб шашлык" },
-  { id: "gr5", name: "Курица в беконе (4 шт.)", price: 350, cat: "grill", unit: "", keys: "курица курицей бекон" },
-  { id: "gr6", name: "Шашлык из курицы", price: 200, cat: "grill", unit: "за 100 г", keys: "курица курицей шашлык мясо" },
+  { id: "gr1", name: "Шашлык куриный", price: 200, cat: "grill", unit: "за 100 г", keys: "свинина свиной шашлык мясо мангал" },
+  { id: "gr2", name: "Шашлык из свиного шеи", price: 250, cat: "grill", unit: "за 100 г", keys: "свинина шея шашлык мясо" },
+  { id: "gr3", name: "Шашлык в клире из свиной грудинки", price: 1400, cat: "grill", unit: "", keys: "свинина грудинка клир шашлык" },
+  { id: "gr4", name: "Шашлык в клире из свиного шеи", price: 1600, cat: "grill", unit: "", keys: "свинина шея клир шашлык" },
+  { id: "gr5", name: "Курица в банке (4 шт.)", price: 350, cat: "grill", unit: "", keys: "курица куриная банка" },
+  { id: "gr6", name: "Шашлык из курицы", price: 200, cat: "grill", unit: "за 100 г", keys: "курица куриная шашлык мясо" },
   { id: "gr7", name: "Стейк из свинины", price: 200, cat: "grill", unit: "за 100 г", keys: "свинина стейк мясо" },
-  { id: "gr8", name: "Свиные рёбра", price: 200, cat: "grill", unit: "за 100 г", keys: "свинина рёбра мясо" },
+  { id: "gr8", name: "Шашлык кебаб", price: 200, cat: "grill", unit: "за 100 г", keys: "свинина кебаб мясо" },
 
   { id: "sn1", name: "Картошка фри", price: 230, cat: "snacks", unit: "порция", keys: "картофель фри картошка" },
   { id: "sn2", name: "Наггетсы (7 шт.)", price: 250, cat: "snacks", unit: "", keys: "курица наггетсы" },
-  { id: "sn3", name: "Сырные шарики с моцареллой", price: 320, cat: "snacks", unit: "", keys: "сыр моцарелла" },
-  { id: "sn4", name: "Овощи на гриле", price: 250, cat: "snacks", unit: "", keys: "овощи гриль" },
-  { id: "sn5", name: "Луковые кольца", price: 250, cat: "snacks", unit: "", keys: "лук кольца" }
+  { id: "sn3", name: "Сырные шарики с кетчупом", price: 320, cat: "snacks", unit: "", keys: "сыр кетчуп" },
+  { id: "sn4", name: "Луковые кольца", price: 250, cat: "snacks", unit: "", keys: "лук кольца" },
+  { id: "sn5", name: "Луковый салат", price: 250, cat: "snacks", unit: "", keys: "лук салат" }
 ];
 
 const categoryNames = { shawarma: "Шаурма", grill: "Мясо на мангале", snacks: "Закуски" };
@@ -28,18 +28,16 @@ const categoryOrder = ["shawarma", "grill", "snacks"];
 const byId = Object.fromEntries(products.map(p => [p.id, p]));
 
 const promos = [
-  ["Бесплатная доставка от 2000 ₽", "Заказывай любимые блюда — доставку берём на себя."],
-  ["Комбо к вечеру", "Собери компанию — горячее уже на подходе."],
-  ["Вкуснее вместе", "Добавь любимую закуску к мясу с мангала."],
-  ["Жаркий выбор дня", "Загляни в меню и выбери что-нибудь с огоньком."]
+  ["Бесплатная доставка от 2000 ₽", "Соберите большой заказ — доставим быстро и горячим."],
+  ["Мясо на углях", "Готовим шашлык — сочный, дымный и прямо с мангала."],
+  ["Горячая подача", "Добавьте любимые закуски к мясу на мангале."],
+  ["Заказ за пару минут", "Соберите заказ и выберите что-то вкусное в пару кликов."]
 ];
 
 const THEMES = {
   balans: { file: "style-balans.css", title: "Баланс", color: "#11100f" },
-  streetfood: { file: "style-streetfood.css", title: "Street Food", color: "#f4e7d2" },
-  "gastro-premium": { file: "style-gastro-premium.css", title: "Gastro Premium", color: "#f5f2eb" },
+  barber: { file: "style-barber.css", title: "Барбер", color: "#080809" },
   neon: { file: "style-neon.css", title: "Ночной неон", color: "#0d0705" },
-  dym: { file: "style-dym.css", title: "Дым", color: "#100d0c" },
   kraft: { file: "style-kraft.css", title: "Крафт", color: "#efe3c8" },
   indigo: { file: "style-indigo.css", title: "Индиго", color: "#0f1522" }
 };
@@ -57,8 +55,6 @@ let category = "all";
 let favouritesOnly = false;
 let promoIndex = 0;
 let promoPaused = false;
-
-/* ---------- Утилиты ---------- */
 
 function readStorage(key, fallback) {
   try {
@@ -107,8 +103,6 @@ function matchesQuery(product, query) {
   });
 }
 
-/* ---------- Состояние корзины и избранного ---------- */
-
 let cart = readStorage(STORAGE.cart, {});
 if (!cart || typeof cart !== "object" || Array.isArray(cart)) cart = {};
 Object.keys(cart).forEach(id => {
@@ -118,8 +112,6 @@ Object.keys(cart).forEach(id => {
 const favourites = new Set(
   (readStorage(STORAGE.favs, []) || []).filter(id => byId[id])
 );
-
-/* ---------- DOM ---------- */
 
 const grid = document.getElementById("menuGrid");
 const search = document.getElementById("search");
@@ -143,8 +135,6 @@ const themeColor = document.getElementById("themeColor");
 const docDialog = document.getElementById("docDialog");
 const docTitle = document.getElementById("docTitle");
 const docBody = document.getElementById("docBody");
-
-/* ---------- Меню ---------- */
 
 function renderFavouritesCount() {
   favCount.textContent = favourites.size;
@@ -172,8 +162,8 @@ function render() {
 
   if (!list.length) {
     const message = favouritesOnly
-      ? "В избранном пока пусто — нажми на сердечко у блюда."
-      : "Ничего не найдено. Попробуй изменить запрос.";
+      ? "В избранном пока пусто — добавьте блюдо из меню."
+      : "Ничего не найдено. Попробуйте другой запрос.";
     grid.innerHTML = `<div class="empty">${message}</div>`;
     return;
   }
@@ -203,7 +193,7 @@ function render() {
         <div class="dish-top">
           <div>
             <h3>${product.name}</h3>
-            <div class="unit">${product.unit || "Приготовим после заказа"}</div>
+            <div class="unit">${product.unit || "подача прямо с мангала"}</div>
           </div>
           <button class="fav${active ? " is-fav" : ""}" type="button" data-id="${product.id}" aria-pressed="${active}"
             aria-label="${active ? "Убрать из избранного: " : "В избранное: "}${product.name}">
@@ -227,8 +217,6 @@ function render() {
   });
 }
 
-/* ---------- Избранное ---------- */
-
 function toggleFavourite(id) {
   const product = byId[id];
   if (!product) return;
@@ -251,8 +239,6 @@ favToggle.addEventListener("click", () => {
   renderFavouritesCount();
   render();
 });
-
-/* ---------- Корзина ---------- */
 
 function cartItems() {
   return Object.keys(cart)
@@ -323,7 +309,7 @@ function renderCart() {
   deliveryBar.style.width = progress + "%";
   deliveryMeter.classList.toggle("is-free", total >= DELIVERY_FREE_FROM);
   deliveryText.textContent = total >= DELIVERY_FREE_FROM
-    ? "Доставка бесплатно — порог собран"
+    ? "Доставка бесплатная — можно оформлять"
     : total === 0
       ? `Бесплатная доставка от ${money(DELIVERY_FREE_FROM)}`
       : `До бесплатной доставки — ${money(remaining)}`;
@@ -414,8 +400,6 @@ checkoutButton.addEventListener("click", () => {
   showToast("Оформление заказа подключим позже — это демо.");
 });
 
-/* ---------- Уведомления ---------- */
-
 let toastTimer = null;
 
 function showToast(message) {
@@ -424,8 +408,6 @@ function showToast(message) {
   clearTimeout(toastTimer);
   toastTimer = setTimeout(() => toast.classList.remove("show"), 1800);
 }
-
-/* ---------- Поиск и категории ---------- */
 
 document.querySelectorAll(".cat").forEach(button => {
   button.addEventListener("click", () => {
@@ -437,8 +419,6 @@ document.querySelectorAll(".cat").forEach(button => {
 });
 
 search.addEventListener("input", render);
-
-/* ---------- Анимация шампура ---------- */
 
 const heroArt = document.getElementById("heroArt");
 
@@ -459,7 +439,6 @@ if (heroArt) {
   });
   heroArt.addEventListener("click", playHeroScene);
 
-  // Один раз показываем сцену, когда она появляется на экране.
   const autoPlayHero = () => {
     if (heroAutoplayed) return;
     heroAutoplayed = true;
@@ -493,7 +472,6 @@ document.querySelectorAll("[data-cat-jump]").forEach(link => {
     }
   });
 });
-/* ---------- Дизайны ---------- */
 
 function applyTheme(key, persist) {
   const theme = THEMES[key];
@@ -520,14 +498,12 @@ document.querySelectorAll(".theme-button").forEach(button => {
   button.addEventListener("click", () => applyTheme(button.dataset.theme, true));
 });
 
-let initialTheme = "balans";
+let initialTheme = "barber";
 try {
   const saved = localStorage.getItem(STORAGE.theme);
   if (saved && THEMES[saved]) initialTheme = saved;
 } catch (e) {}
 applyTheme(initialTheme, false);
-
-/* ---------- Промо ---------- */
 
 function nextPromo() {
   const box = document.getElementById("promo");
@@ -553,34 +529,32 @@ setInterval(() => {
   if (!reducedMotion && !promoPaused) nextPromo();
 }, 6500);
 
-/* ---------- Информационные документы ---------- */
-
 const documents = {
   delivery: {
     title: "Доставка и оплата",
     html: `
-      <p>Бесплатная доставка по городу — при заказе от 2000 ₽. Стоимость доставки при меньшей сумме рассчитывает оператор.</p>
+      <p>Бесплатная доставка по городу — при заказе от 2000 ₽. Стоимость доставки при меньшей сумме уточняйте у оператора.</p>
       <ul>
         <li>Среднее время доставки — 25–40 минут.</li>
-        <li>Оплата картой онлайн, картой курьеру или наличными.</li>
-        <li>Зона доставки и точные тарифы уточняйте по телефону.</li>
+        <li>Оплата возможна онлайн, картой курьеру или наличными.</li>
+        <li>Заказ доставим в тёплом термопакете по возможности.</li>
       </ul>
-      <h3>Демо-режим</h3>
-      <p>Замените этот текст условиями вашего заведения: зоны, время работы, способы оплаты и минимальный заказ.</p>
+      <h3>Самовывоз</h3>
+      <p>Заказать можно по телефону или здесь на сайте: соберите заказ, уточните адрес и удобное время.</p>
     `
   },
   privacy: {
     title: "Политика конфиденциальности",
     html: `
-      <p>Мы используем контактные данные только для связи по заказу и не передаём их третьим лицам без необходимости.</p>
-      <p>Перед публикацией замените этот текст на юридически готовую политику: какие данные собираете, зачем, сколько храните и как отозвать согласие.</p>
+      <p>Мы обрабатываем контактные данные только для оформления заказа и связи по заказу: имя, телефон, адрес и комментарий.</p>
+      <p>Данные используются только для обработки заказа. Мы не передаём их третьим лицам, кроме служб доставки по необходимости.</p>
     `
   },
   offer: {
     title: "Публичная оферта",
     html: `
-      <p>Оформляя заказ, вы соглашаетесь с условиями доставки, оплаты и возврата, опубликованными на сайте.</p>
-      <p>Перед публикацией замените этот текст на актуальную оферту с реквизитами продавца и правилами оказания услуг.</p>
+      <p>Оформляя заказ, вы подтверждаете согласие с условиями доставки и оплаты, указанными на сайте.</p>
+      <p>Меню и цены на сайте носят информационный характер и могут уточняться оператором при подтверждении заказа.</p>
     `
   }
 };
@@ -600,8 +574,6 @@ document.getElementById("docClose").addEventListener("click", () => docDialog.cl
 docDialog.addEventListener("click", event => {
   if (event.target === docDialog) docDialog.close();
 });
-
-/* ---------- Старт ---------- */
 
 renderFavouritesCount();
 render();

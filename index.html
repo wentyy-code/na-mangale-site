@@ -1,31 +1,28 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="ru">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#11100f" id="themeColor">
-<title>На мангале — шаурма и мясо на мангале с доставкой</title>
+<meta name="theme-color" content="#080809" id="themeColor">
+<title>На мангале — мясо на углях и шаурма</title>
 <meta name="description" content="На мангале — шаурма, мясо на мангале и закуски. Готовим на огне и с характером. Бесплатная доставка от 2000 ₽.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="На мангале — жарим с характером">
+<meta property="og:title" content="На мангале — Огонь и характер">
 <meta property="og:description" content="Шаурма, мясо на мангале и закуски. Готовим на огне, доставляем горячим.">
 <meta property="og:image" content="images/og-cover.jpg">
 <meta property="og:locale" content="ru_RU">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2311100f'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23ff6b22'%3E%E2%99%A8%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080809'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23c9a87c'%3E%E2%99%A8%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&family=Unbounded:wght@400;600;800&display=swap" rel="stylesheet">
-<link id="themeStylesheet" rel="stylesheet" href="style-balans.css">
-<link rel="stylesheet" href="common.css">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="common.css">`n<link id="themeStylesheet" rel="stylesheet" href="style-barber.css">
 <script>
 (function () {
   try {
     var files = {
       "balans": "style-balans.css",
-      "streetfood": "style-streetfood.css",
-      "gastro-premium": "style-gastro-premium.css",
+      "barber": "style-barber.css",
       "neon": "style-neon.css",
-      "dym": "style-dym.css",
       "kraft": "style-kraft.css",
       "indigo": "style-indigo.css"
     };
@@ -54,22 +51,22 @@
       <div class="brand-mark" aria-hidden="true">♨</div>
       <div>
         <div class="brand-name">На мангале</div>
-        <div class="brand-sub">ЖАРИМ С ХАРАКТЕРОМ</div>
+        <div class="brand-sub">Шашлык и шаурма на огне</div>
       </div>
     </div>
 
     <nav class="main-nav" aria-label="Навигация">
       <a href="#menu">Меню</a>
-      <a href="#promo">Акция</a>
+      <a href="#promo">Акции</a>
       <a href="#contacts">Контакты</a>
     </nav>
 
     <div class="top-actions">
-      <a class="phone" href="tel:+70000000000">☎ +7 (000) 000-00-00</a>
-      <span class="support">Поддержка ежедневно</span>
-      <button class="login" type="button" aria-label="Войти — демонстрация">Войти ↗</button>
+      <a class="phone" href="tel:+70000000000">+7 (000) 000-00-00</a>
+      <span class="support">Горячая линия</span>
+      <button class="login" type="button" aria-label="Войти в аккаунт">Войти</button>
       <button class="cart head-cart" id="cart" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="cartDrawer">
-        <span class="cart-icon" aria-hidden="true">▣</span>
+        <span class="cart-icon" aria-hidden="true">🛒</span>
         <span class="cart-label">Корзина</span>
         <span class="cart-count" id="cartCount">0</span>
         <span class="cart-sum" id="cartTotal">0 ₽</span>
@@ -77,16 +74,14 @@
     </div>
   </div>
 
-  <nav class="theme-switcher" aria-label="Выбор дизайна">
-    <span class="theme-switcher-label">Дизайн</span>
+  <nav class="theme-switcher" aria-label="Выбор стиля">
+    <span class="theme-switcher-label">Стиль</span>
     <div class="theme-buttons">
-      <button class="theme-button active" type="button" data-theme="balans" aria-pressed="true" title="Баланс — тёмный минимализм">Баланс</button>
-      <button class="theme-button" type="button" data-theme="streetfood" aria-pressed="false" title="Street Food — плакатный стиль">Street Food</button>
-      <button class="theme-button" type="button" data-theme="gastro-premium" aria-pressed="false" title="Gastro Premium — светлый редакционный">Gastro Premium</button>
-      <button class="theme-button" type="button" data-theme="neon" aria-pressed="false" title="Ночной неон — огненный гриль-бар после заката">Ночной неон</button>
-      <button class="theme-button" type="button" data-theme="dym" aria-pressed="false" title="Дым — тёмный гриль-бар: огонь, дым и большое мясо">Дым</button>
-      <button class="theme-button" type="button" data-theme="kraft" aria-pressed="false" title="Крафт — тёплая бумага, штампы и живой огонь">Крафт</button>
-      <button class="theme-button" type="button" data-theme="indigo" aria-pressed="false" title="Индиго — глубокий синий вечер, янтарный огонь и чистая подача">Индиго</button>
+      <button class="theme-button" type="button" data-theme="balans" aria-pressed="false" title="Баланс — тёплый тёмный">Баланс</button>
+      <button class="theme-button active" type="button" data-theme="barber" aria-pressed="true" title="Барбер — строгий премиальный, графит и беж">Барбер</button>
+      <button class="theme-button" type="button" data-theme="neon" aria-pressed="false" title="Ночной неон — тёмный неон-бар">Ночной неон</button>
+      <button class="theme-button" type="button" data-theme="kraft" aria-pressed="false" title="Крафт — тёплая бумага, штампы">Крафт</button>
+      <button class="theme-button" type="button" data-theme="indigo" aria-pressed="false" title="Индиго — глубокий тихий премиум">Индиго</button>
     </div>
   </nav>
 </header>
@@ -94,22 +89,23 @@
 <main class="wrap">
   <section class="hero">
     <div class="hero-copy">
-      <div class="eyebrow">Вкус настоящего огня</div>
-      <h1 class="hero-title-classic">Горячо.<br><em>Сочно.</em> По делу.</h1>
-      <h1 class="hero-title-new">Огонь.<br>Мясо.<br><em>Твой заказ.</em></h1>
-      <p class="hero-lead hero-lead-classic">Мясо с мангала, горячая шаурма и закуски — готовим с огнём и характером. Выбирай любимое и добавляй в корзину.</p>
-      <p class="hero-lead hero-lead-new">Готовим на живых углях и привозим горячим. Выбирай из меню — остальное мы берём на себя.</p>
+      <div class="eyebrow">Жар. Уголь. Характер.</div>
+      <h1 class="hero-title-classic">Жарко.<br><em>Сочно.</em> По делу.</h1>
+      <h1 class="hero-title-new">Мясо.<br>Огонь.<br><em>Ваш характер.</em></h1>
+      <p class="hero-lead hero-lead-classic">Шаурма и мангал, сочная мясная классика — готовим к вечеру и по‑настоящему. Выбираем любимое и добавляем в корзину.</p>
+      <p class="hero-lead hero-lead-new">Готовим на огне: уголь и настоящий жар. Выбирайте из меню — доставим мы быстро на дом.</p>
       <div class="hero-cta">
         <a class="btn-primary" href="#menu">Смотреть меню</a>
         <a class="btn-secondary" href="tel:+70000000000">Позвонить</a>
       </div>
       <div class="hero-stats">
         <div class="stat"><strong>18</strong><span>позиций в меню</span></div>
-        <div class="stat"><strong>25 мин</strong><span>средняя подача</span></div>
+        <div class="stat"><strong>25 мин</strong><span>средняя готовка</span></div>
         <div class="stat"><strong>от 2000 ₽</strong><span>доставка бесплатно</span></div>
       </div>
     </div>
-    <button class="hero-art" id="heroArt" type="button" aria-label="Анимация: шампур с шашлыком поднимается с мангала, кусочки расходятся и снова собираются, с мяса капает жир. Нажмите или наведите, чтобы запустить">      <svg class="hero-scene" viewBox="0 0 520 340" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+    <button class="hero-art" id="heroArt" type="button" aria-label="Анимация: мясо на мангале, горячие угли и дым. Нажмите для повтора.">
+      <svg class="hero-scene" viewBox="0 0 520 340" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
         <defs>
           <linearGradient id="dymMetal" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0" stop-color="#5a463b"/>
@@ -118,252 +114,232 @@
           </linearGradient>
           <linearGradient id="dymRim" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0" stop-color="#7b6152"/>
-            <stop offset=".55" stop-color="#3d2c24"/>
-            <stop offset="1" stop-color="#211713"/>
+            <stop offset="1" stop-color="#2a1e19"/>
           </linearGradient>
-          <radialGradient id="dymCoals" cx=".5" cy=".45" r=".62">
-            <stop offset="0" stop-color="#ffd27a"/>
-            <stop offset=".38" stop-color="#ff7a26"/>
-            <stop offset=".75" stop-color="#b33412"/>
-            <stop offset="1" stop-color="#4d1207"/>
+          <linearGradient id="dymMeat1" x1="0" y1="0" x2=".2" y2="1">
+            <stop offset="0" stop-color="#c9855a"/>
+            <stop offset=".5" stop-color="#8a3f24"/>
+            <stop offset="1" stop-color="#4d1f14"/>
+          </linearGradient>
+          <linearGradient id="dymMeat2" x1="0" y1="0" x2=".2" y2="1">
+            <stop offset="0" stop-color="#d9996a"/>
+            <stop offset=".5" stop-color="#9a4a2a"/>
+            <stop offset="1" stop-color="#5a2516"/>
+          </linearGradient>
+          <radialGradient id="dymCoalGlow" cx="50%" cy="40%" r="60%">
+            <stop offset="0" stop-color="#ffb05a"/>
+            <stop offset=".45" stop-color="#ff5a1a"/>
+            <stop offset="1" stop-color="#7a1a05"/>
           </radialGradient>
-          <linearGradient id="dymMeat" x1=".18" y1="0" x2=".82" y2="1">
-            <stop offset="0" stop-color="#d98c4d"/>
-            <stop offset=".38" stop-color="#b06633"/>
-            <stop offset=".72" stop-color="#7e3f1e"/>
-            <stop offset="1" stop-color="#54260f"/>
-          </linearGradient>
-          <linearGradient id="dymFat" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#ffe9b8"/>
-            <stop offset="1" stop-color="#d79a45"/>
-          </linearGradient>
-          <radialGradient id="dymGlow" cx=".5" cy=".5" r=".5">
-            <stop offset="0" stop-color="rgba(255,122,38,.55)"/>
-            <stop offset=".5" stop-color="rgba(255,90,31,.2)"/>
-            <stop offset="1" stop-color="rgba(255,90,31,0)"/>
-          </radialGradient>
-          <linearGradient id="dymRod" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#e8ddd2"/>
-            <stop offset=".5" stop-color="#9b8d80"/>
-            <stop offset="1" stop-color="#554a42"/>
-          </linearGradient>
-          <filter id="dymBlur" x="-40%" y="-40%" width="180%" height="180%">
-            <feGaussianBlur stdDeviation="6"/>
+          <filter id="dymGlow" x="-40%" y="-60%" width="180%" height="220%">
+            <feGaussianBlur stdDeviation="6" result="b"/>
+            <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
           </filter>
           <filter id="dymSoft" x="-30%" y="-30%" width="160%" height="160%">
-            <feGaussianBlur stdDeviation="2.2"/>
+            <feGaussianBlur stdDeviation="3"/>
           </filter>
-          <g id="dymMeatPiece">
-            <path d="M-24,-26 C-13,-31 13,-29 22,-18 C28,-8 27,10 20,20 C12,29 -10,30 -20,22 C-27,14 -29,-6 -24,-26 Z" fill="url(#dymMeat)"/>
-            <path d="M-20,18 C-9,25 10,24 19,16" fill="none" stroke="#3d1b0e" stroke-width="5" stroke-linecap="round" opacity=".5"/>
-            <path d="M-18,-16 C-8,-22 10,-21 18,-13" fill="none" stroke="#3a1a0d" stroke-width="4.5" stroke-linecap="round" opacity=".55"/>
-            <path d="M-17,1 C-6,-4 7,-4 16,1" fill="none" stroke="#451f10" stroke-width="4" stroke-linecap="round" opacity=".45"/>
-            <ellipse cx="-8" cy="-13" rx="10" ry="5" fill="#f4c492" opacity=".45" transform="rotate(-14)"/>
-            <ellipse cx="9" cy="12" rx="7" ry="3.4" fill="#f0b070" opacity=".22" transform="rotate(10)"/>
-            <circle cx="15" cy="-5" r="1.6" fill="#ffe1b0" opacity=".65"/>
-            <circle cx="-13" cy="8" r="1.2" fill="#ffdcaa" opacity=".5"/>
-          </g>
         </defs>
 
-        <ellipse cx="260" cy="272" rx="190" ry="58" fill="url(#dymGlow)" opacity=".55"/>
+        <ellipse class="scene-shadow" cx="260" cy="292" rx="190" ry="20" fill="#000" opacity=".28"/>
 
-        <g class="scene-smoke" fill="#d6c3ae" filter="url(#dymBlur)">
-          <path class="smoke-puff smoke-1" d="M168 250 C158 232 176 220 186 228 C192 212 216 214 218 232 C230 226 242 238 234 250 Z" opacity="0"/>
-          <path class="smoke-puff smoke-2" d="M286 248 C276 226 298 214 310 224 C316 206 342 210 342 230 C356 224 366 238 356 250 Z" opacity="0"/>
-          <path class="smoke-puff smoke-3" d="M222 244 C214 228 232 216 242 224 C248 208 270 210 272 228 C284 224 292 236 284 246 Z" opacity="0"/>
-        </g>
-
-        <g class="mangal">
-          <path d="M118 286 L104 330 L116 330 L132 286 Z" fill="#1a1310"/>
-          <path d="M402 286 L416 330 L404 330 L388 286 Z" fill="#1a1310"/>
-          <rect x="92" y="246" width="336" height="60" rx="12" fill="url(#dymMetal)"/>
-          <rect x="104" y="252" width="312" height="42" rx="7" fill="#160d09"/>
-          <g class="coals">
-            <ellipse cx="142" cy="270" rx="26" ry="10" fill="url(#dymCoals)" opacity=".9"/>
-            <ellipse cx="194" cy="266" rx="24" ry="9" fill="url(#dymCoals)"/>
-            <ellipse cx="246" cy="271" rx="27" ry="10" fill="url(#dymCoals)" opacity=".92"/>
-            <ellipse cx="300" cy="266" rx="23" ry="9" fill="url(#dymCoals)"/>
-            <ellipse cx="350" cy="270" rx="26" ry="10" fill="url(#dymCoals)" opacity=".88"/>
-            <ellipse cx="392" cy="267" rx="17" ry="7" fill="url(#dymCoals)" opacity=".8"/>
-            <ellipse cx="260" cy="276" rx="120" ry="10" fill="#ff6a1f" opacity=".18" filter="url(#dymSoft)"/>
-          </g>
-          <rect x="100" y="282" width="320" height="15" rx="7" fill="url(#dymRim)"/>
-          <path d="M108 286 H412" stroke="#a98e7a" stroke-width="1.6" stroke-linecap="round" opacity=".55"/>
-          <circle cx="114" cy="290" r="2.2" fill="#16100d"/>
-          <circle cx="406" cy="290" r="2.2" fill="#16100d"/>
-          <path d="M112 308 H408" stroke="#0b0806" stroke-width="2" opacity=".5"/>
-        </g>
-
-        <g class="skewer-lift">
-          <g class="skewer-rod">
-            <rect x="58" y="258" width="402" height="5" rx="2.5" fill="url(#dymRod)"/>
-            <path d="M58 260.5 L40 260.5 L58 255 L58 266 Z" fill="#b9aa9b"/>
-            <path d="M452 251 C470 251 478 258 478 266 C478 274 470 281 452 281" fill="none" stroke="url(#dymRod)" stroke-width="6" stroke-linecap="round"/>
-            <path d="M455 255 C466 255 471 259 471 266 C471 273 466 277 455 277" fill="none" stroke="#3a2f28" stroke-width="1.4" opacity=".65"/>
-          </g>
-
-          <g transform="translate(150 260)">
-            <g class="chunk chunk-1" style="--dx:-10px">
-              <use href="#dymMeatPiece" transform="rotate(-7) scale(.98)"/>
-              <path class="drip drip-a" d="M2 24 C-3 33 -4 39 2 46 C7 39 6 33 2 24 Z" fill="url(#dymFat)"/>
+        <g class="scene-mangal">
+          <path d="M85 236 L105 296 L130 296 L120 236 Z" fill="url(#dymMetal)"/>
+          <path d="M435 236 L415 296 L390 296 L400 236 Z" fill="url(#dymMetal)"/>
+          <rect x="70" y="202" width="380" height="42" rx="8" fill="url(#dymMetal)"/>
+          <rect x="62" y="194" width="396" height="18" rx="6" fill="url(#dymRim)"/>
+          <rect x="118" y="244" width="20" height="18" rx="3" fill="#2a1d18" opacity=".7"/>
+          <rect x="382" y="244" width="20" height="18" rx="3" fill="#2a1d18" opacity=".7"/>
+          <g class="scene-coals">
+            <ellipse cx="150" cy="224" rx="28" ry="12" fill="#2a1d18"/>
+            <ellipse cx="205" cy="228" rx="30" ry="13" fill="#261a15"/>
+            <ellipse cx="260" cy="226" rx="32" ry="13" fill="#2d1f19"/>
+            <ellipse cx="315" cy="228" rx="30" ry="13" fill="#261a15"/>
+            <ellipse cx="370" cy="224" rx="28" ry="12" fill="#2a1d18"/>
+            <g class="coal-glow" filter="url(#dymGlow)">
+              <ellipse cx="170" cy="220" rx="22" ry="8" fill="#ff6a28" opacity=".85"/>
+              <ellipse cx="230" cy="223" rx="26" ry="9" fill="#ff7a2a" opacity=".9"/>
+              <ellipse cx="290" cy="222" rx="26" ry="9" fill="#ff7a2a" opacity=".9"/>
+              <ellipse cx="350" cy="220" rx="22" ry="8" fill="#ff6a28" opacity=".85"/>
+              <ellipse cx="200" cy="226" rx="14" ry="5" fill="#ffb060" opacity=".7"/>
+              <ellipse cx="260" cy="227" rx="16" ry="5" fill="#ffbe6a" opacity=".75"/>
+              <ellipse cx="320" cy="226" rx="14" ry="5" fill="#ffb060" opacity=".7"/>
+            </g>
+            <g class="coal-cracks" fill="none" stroke="#ffb46a" stroke-width="1.2" stroke-linecap="round">
+              <path d="M155 220 l10 2 8-3"/><path d="M218 224 l12-2 10 3"/>
+              <path d="M278 223 l10 2 12-2"/><path d="M338 221 l10-1 8 3"/>
             </g>
           </g>
-          <g transform="translate(203 258)">
-            <g class="chunk chunk-2" style="--dx:-5px">
-              <use href="#dymMeatPiece" transform="rotate(4) scale(1.02)"/>
-            </g>
-          </g>
-          <g transform="translate(257 261)">
-            <g class="chunk chunk-3" style="--dx:0px">
-              <use href="#dymMeatPiece" transform="rotate(-2) scale(.96)"/>
-              <path class="drip drip-b" d="M1 24 C-4 32 -5 38 1 45 C6 38 5 32 1 24 Z" fill="url(#dymFat)"/>
-            </g>
-          </g>
-          <g transform="translate(310 258)">
-            <g class="chunk chunk-4" style="--dx:5px">
-              <use href="#dymMeatPiece" transform="rotate(6) scale(1.01)"/>
-            </g>
-          </g>
-          <g transform="translate(363 261)">
-            <g class="chunk chunk-5" style="--dx:10px">
-              <use href="#dymMeatPiece" transform="rotate(-4) scale(.97)"/>
-              <path class="drip drip-c" d="M0 24 C-4 33 -5 40 0 47 C5 40 4 33 0 24 Z" fill="url(#dymFat)"/>
-            </g>
+          <g fill="#7a6a60" opacity=".85">
+            <rect x="92" y="184" width="336" height="4" rx="2"/>
+            <rect x="92" y="174" width="336" height="4" rx="2"/>
+            <rect x="92" y="164" width="336" height="4" rx="2"/>
+            <rect x="92" y="154" width="336" height="4" rx="2"/>
           </g>
         </g>
 
-        <g class="scene-sparks" fill="#ffcf7a">
-          <circle class="spark spark-1" cx="176" cy="264" r="2.2" opacity="0"/>
-          <circle class="spark spark-2" cx="262" cy="268" r="1.8" opacity="0"/>
-          <circle class="spark spark-3" cx="334" cy="264" r="2" opacity="0"/>
+        <g class="scene-skewer scene-skewer--a">
+          <rect class="skewer-bar" x="48" y="150" width="424" height="6" rx="3" fill="#b8b0a6"/>
+          <polygon points="48,153 28,146 28,160" fill="#d2cbc2"/>
+          <rect x="440" y="140" width="22" height="26" rx="4" fill="#8a6a54"/>
+          <g class="meat-chunk">
+            <ellipse cx="150" cy="153" rx="28" ry="20" fill="url(#dymMeat1)"/>
+            <ellipse cx="148" cy="147" rx="18" ry="9" fill="#d89a70" opacity=".35"/>
+            <path d="M135 158 q15 6 30 0" fill="none" stroke="#5a2818" stroke-width="2" opacity=".5"/>
+          </g>
+          <g class="meat-chunk">
+            <ellipse cx="215" cy="153" rx="26" ry="19" fill="url(#dymMeat2)"/>
+            <ellipse cx="213" cy="147" rx="16" ry="8" fill="#e0a878" opacity=".35"/>
+            <path d="M201 159 q14 5 28 0" fill="none" stroke="#5a2818" stroke-width="2" opacity=".5"/>
+          </g>
+          <g class="meat-chunk">
+            <ellipse cx="278" cy="153" rx="28" ry="20" fill="url(#dymMeat1)"/>
+            <ellipse cx="276" cy="147" rx="18" ry="9" fill="#d89a70" opacity=".35"/>
+            <path d="M263 158 q15 6 30 0" fill="none" stroke="#5a2818" stroke-width="2" opacity=".5"/>
+          </g>
+          <g class="meat-chunk">
+            <ellipse cx="342" cy="153" rx="26" ry="19" fill="url(#dymMeat2)"/>
+            <ellipse cx="340" cy="147" rx="16" ry="8" fill="#e0a878" opacity=".35"/>
+            <path d="M328 159 q14 5 28 0" fill="none" stroke="#5a2818" stroke-width="2" opacity=".5"/>
+          </g>
+          <g class="meat-chunk">
+            <ellipse cx="400" cy="153" rx="24" ry="18" fill="url(#dymMeat1)"/>
+            <ellipse cx="398" cy="148" rx="14" ry="7" fill="#d89a70" opacity=".35"/>
+          </g>
+        </g>
+
+        <g class="scene-flames" filter="url(#dymGlow)" fill="url(#dymCoalGlow)">
+          <path class="flame f1" d="M150 214 q-14 -28 2 -58 q10 18 6 32 q10 -16 10 -30 q16 30 -2 56 Z"/>
+          <path class="flame f2" d="M210 218 q-16 -32 4 -66 q12 20 6 36 q12 -18 12 -34 q18 34 -2 64 Z"/>
+          <path class="flame f3" d="M270 216 q-18 -36 4 -72 q14 24 8 42 q12 -20 12 -38 q20 38 -4 68 Z"/>
+          <path class="flame f4" d="M330 218 q-16 -32 4 -66 q12 20 6 36 q12 -18 12 -34 q18 34 -2 64 Z"/>
+          <path class="flame f5" d="M390 214 q-14 -28 2 -58 q10 18 6 32 q10 -16 10 -30 q16 30 -2 56 Z"/>
+        </g>
+        <g class="scene-flames-core" fill="#ffe6a8">
+          <ellipse class="core c1" cx="154" cy="200" rx="6" ry="14" opacity=".9"/>
+          <ellipse class="core c2" cx="216" cy="202" rx="7" ry="16" opacity=".9"/>
+          <ellipse class="core c3" cx="274" cy="198" rx="8" ry="18" opacity=".95"/>
+          <ellipse class="core c4" cx="332" cy="202" rx="7" ry="16" opacity=".9"/>
+          <ellipse class="core c5" cx="390" cy="200" rx="6" ry="14" opacity=".9"/>
+        </g>
+
+        <g class="scene-smoke" fill="#d8ccc0">
+          <ellipse class="smoke s1" cx="200" cy="120" rx="22" ry="12"/>
+          <ellipse class="smoke s2" cx="260" cy="100" rx="26" ry="14"/>
+          <ellipse class="smoke s3" cx="320" cy="118" rx="22" ry="12"/>
+          <ellipse class="smoke s4" cx="240" cy="70" rx="20" ry="11"/>
+          <ellipse class="smoke s5" cx="290" cy="58" rx="18" ry="10"/>
+        </g>
+
+        <g class="scene-sparks" fill="#ffcf8a">
+          <circle class="spark k1" cx="210" cy="180" r="2.2"/>
+          <circle class="spark k2" cx="255" cy="170" r="1.8"/>
+          <circle class="spark k3" cx="290" cy="185" r="2"/>
+          <circle class="spark k4" cx="330" cy="175" r="1.6"/>
+          <circle class="spark k5" cx="240" cy="190" r="1.8"/>
+          <circle class="spark k6" cx="305" cy="168" r="2.1"/>
+        </g>
+
+        <g class="scene-heat" filter="url(#dymSoft)" fill="none" stroke="#ffd39a" stroke-width="1.2">
+          <path class="heat h1" d="M230 135 q10 -10 0 -20 q-10 -10 0 -20"/>
+          <path class="heat h2" d="M290 128 q-10 -10 0 -20 q10 -10 0 -20"/>
         </g>
       </svg>
-      <span class="hero-play" aria-hidden="true">▶ Анимация</span>
+      <span class="hero-play" aria-hidden="true">▶ Показать</span>
     </button>
   </section>
 
   <div class="search-row">
     <label class="searchbox">
       <span aria-hidden="true">⌕</span>
-      <input id="search" type="search" placeholder="Найти блюдо: например, шашлык или курица..." aria-label="Поиск блюд">
+      <input id="search" type="search" placeholder="Найти блюдо: шаурма, шашлык или курица..." aria-label="Поиск блюда">
     </label>
-    <div class="delivery-chip">🔥 Бесплатная доставка от 2000 ₽</div>
+    <div class="delivery-chip">✓ Бесплатная доставка от 2000 ₽</div>
   </div>
 
   <section class="promo" id="promo" aria-live="polite">
     <div class="promo-copy">
-      <div class="promo-tag">Предложение дня · <span id="promoIndex">01 / 04</span></div>
+      <div class="promo-tag">Акция дня · <span id="promoIndex">01 / 04</span></div>
       <h2 id="promoTitle">Бесплатная доставка от 2000 ₽</h2>
-      <p id="promoText">Заказывай любимые блюда — доставку берём на себя.</p>
+      <p id="promoText">Соберите большой заказ — доставим быстро и горячим.</p>
     </div>
-    <div class="promo-icon" aria-hidden="true">✦</div>
+    <div class="promo-icon" aria-hidden="true">🔥</div>
   </section>
 
-  <!-- Сценарий для темы «Ночной неон»: показан только при data-theme="neon" -->
+  <!-- Сцена для темы "Ночной неон" -->
   <section class="scene scene-neon" aria-labelledby="neonTitle">
     <div class="neon-marquee" aria-hidden="true">
       <div class="neon-track">
-        <span>Огонь до 02:00</span><span>·</span><span>Жарим на углях</span><span>·</span><span>Доставка по городу</span><span>·</span><span>Без полуфабрикатов</span><span>·</span>
-        <span>Огонь до 02:00</span><span>·</span><span>Жарим на углях</span><span>·</span><span>Доставка по городу</span><span>·</span><span>Без полуфабрикатов</span><span>·</span>
+        <span>ОТКРЫТО ДО 02:00</span><span>•</span><span>ЖАР НА УГЛЯХ</span><span>•</span><span>ДОСТАВКА ПО ГОРОДУ</span><span>•</span><span>МЯСО В ДЕЛЕ</span><span>•</span>
+        <span>ОТКРЫТО ДО 02:00</span><span>•</span><span>ЖАР НА УГЛЯХ</span><span>•</span><span>ДОСТАВКА ПО ГОРОДУ</span><span>•</span><span>МЯСО В ДЕЛЕ</span><span>•</span>
       </div>
     </div>
     <div class="neon-scene-grid">
       <article class="neon-card neon-card--hero">
-        <div class="neon-kicker">Ночная смена</div>
-        <h2 id="neonTitle">Открыто до 02:00</h2>
-        <p>После заката мангал не гаснет: шаурма, рёбра и стейки на углях — до поздней ночи. Привезём горячим даже в самый ленивый вечер.</p>
+        <div class="neon-kicker">Ночная точка</div>
+        <h2 id="neonTitle">Открыты до 02:00</h2>
+        <p>Когда хочется настоящего мангала ночью: шаурма, кебаб и стейк на углях — до самого вечера. Заберите горячее сразу с пылу.</p>
         <div class="neon-facts">
-          <div><strong>02:00</strong><span>кухня открыта</span></div>
-          <div><strong>25 мин</strong><span>средняя доставка</span></div>
-          <div><strong>2000 ₽</strong><span>доставка бесплатно</span></div>
+          <div><strong>02:00</strong><span>работаем до</span></div>
+          <div><strong>25 мин</strong><span>средняя готовка</span></div>
+          <div><strong>2000 ₽</strong><span>доставка 0 ₽</span></div>
         </div>
       </article>
-      <div class="photo-slot neon-photo" role="img" aria-label="Место для ночной фотографии подачи, 900 на 1100">
-        <span>Ваше фото · 900×1100</span>
+      <div class="photo-slot neon-photo" role="img" aria-label="Место для фото неоновой вывески">
+        <span>Фото</span>
       </div>
       <article class="neon-card">
         <div class="neon-kicker">После 22:00</div>
-        <h3>Ночное комбо</h3>
-        <p>Шаурма, картошка и напиток — собери сет под настроение и не думай о готовке.</p>
+        <h3>Ночной набор</h3>
+        <p>Шаурма, картошка и напиток — соберите сет на вечер и на компанию.</p>
       </article>
     </div>
   </section>
 
-  <!-- Сценарий для темы «Дым»: показан только при data-theme="dym" -->
-  <section class="scene scene-dym" aria-labelledby="dymTitle">
-    <div class="dym-head">
-      <span class="dym-kicker">Огонь и дым</span>
-      <h2 id="dymTitle">Три шага — <em>и можно есть.</em></h2>
-      <p>Никаких полуфабрикатов и долгих ожиданий. Выбираете, мы жарим на живом угле и привозим горячим.</p>
-    </div>
-    <div class="dym-steps">
-      <article class="dym-step">
-        <span class="dym-num">01</span>
-        <h3>Выбираете</h3>
-        <p>Мясо, шаурма, закуски и соусы — собираете свой вечер в пару касаний.</p>
-      </article>
-      <article class="dym-step">
-        <span class="dym-num">02</span>
-        <h3>Жарим</h3>
-        <p>Живой уголь, правильный жар и минимум специй. Дым делает работу за нас.</p>
-      </article>
-      <article class="dym-step">
-        <span class="dym-num">03</span>
-        <h3>Привозим</h3>
-        <p>Упаковываем горячим и передаём в руки — до самого позднего вечера.</p>
-      </article>
-    </div>
-    <div class="dym-strip">
-      <span>Мясо · угли · дым</span>
-      <p>Готовим с характером и без спешки. Так, как делали бы для себя.</p>
-    </div>
-  </section>
-
-  <!-- Сценарий для темы «Крафт»: показан только при data-theme="kraft" -->
+  <!-- Сцена для темы "Крафт" -->
   <section class="scene scene-kraft" aria-labelledby="kraftTitle">
-    <div class="kraft-stamp" aria-hidden="true">С огня · свежая партия</div>
+    <div class="kraft-stamp" aria-hidden="true">МЯСО НА ОТКРЫТОМ ОГНЕ</div>
     <div class="kraft-grid">
       <article class="kraft-card kraft-card--hero">
-        <div class="kraft-kicker">Жарим при тебе</div>
-        <h2 id="kraftTitle">Мясо. Угли. <em>Ничего лишнего.</em></h2>
-        <p>Собираем заказ, жарим на живом угле и отдаём горячим. Без лишних слов — только вкус, который помнят.</p>
+        <div class="kraft-kicker">Заказ из печи</div>
+        <h2 id="kraftTitle">Сочно. Живо. <em>Прямо с огня.</em></h2>
+        <p>Простая еда, жирный сок и честный вкус. Всё просто — только мясо, правильный продукт.</p>
         <div class="kraft-points">
           <div><strong>18</strong><span>позиций</span></div>
-          <div><strong>25 мин</strong><span>средняя подача</span></div>
+          <div><strong>25 мин</strong><span>средняя готовка</span></div>
           <div><strong>2000 ₽</strong><span>доставка 0 ₽</span></div>
         </div>
       </article>
       <div class="kraft-ticket">
-        <span class="kraft-ticket-top">заказ дня</span>
-        <strong>ШАШЛЫК<br>+ ЛАВАШ</strong>
-        <span class="kraft-ticket-bot">снять с углей</span>
+        <span class="kraft-ticket-top">МЕНЮ ДНЯ</span>
+        <strong>Шашлык<br>+ люля</strong>
+        <span class="kraft-ticket-bot">бери в крафте</span>
       </div>
       <article class="kraft-card">
         <div class="kraft-kicker">По-честному</div>
-        <h3>Вес и жар видны</h3>
-        <p>Свежий маринад, хороший кусок и нормальная порция. Как для своих.</p>
+        <h3>Всё как надо</h3>
+        <p>Свежий маринад, хороший огонь и нормальная порция. Еда для своих.</p>
       </article>
     </div>
   </section>
 
-  <!-- Сценарий для темы «Индиго»: показан только при data-theme="indigo" -->
+  <!-- Сцена для темы "Индиго" -->
   <section class="scene scene-indigo" aria-labelledby="indigoTitle">
     <div class="indigo-grid">
       <article class="indigo-card indigo-card--hero">
-        <div class="indigo-kicker">Вечерний огонь</div>
-        <h2 id="indigoTitle">Тёмный вечер. <em>Яркий вкус.</em></h2>
-        <p>Когда город притихает, мангал только разгорается. Мясо на углях, горячая шаурма и подача без суеты.</p>
+        <div class="indigo-kicker">Вечерний вкус</div>
+        <h2 id="indigoTitle">Тихий огонь. <em>Яркий вкус.</em></h2>
+        <p>Тёмное мясо, плотный мангал и выверенный маринад. Мясо на углях, сочные закуски и готовка без спешки.</p>
         <div class="indigo-meta">
-          <span>жар на углях</span><span>горячая подача</span><span>по городу</span>
+          <span>Жар на углях</span><span>Сочная готовка</span><span>По городу</span>
         </div>
       </article>
       <div class="indigo-glow" aria-hidden="true">
-        <span class="indigo-glow-word">ОГОНЬ</span>
+        <span class="indigo-glow-word">УГОЛЬ</span>
       </div>
       <article class="indigo-card">
-        <div class="indigo-kicker">Настроение</div>
-        <h3>Поздний ужин</h3>
-        <p>Собери заказ на компанию — привезём так, чтобы было горячо.</p>
+        <div class="indigo-kicker">Рекомендация</div>
+        <h3>Выбор дня</h3>
+        <p>Соберите заказ из шашлыка — возьмите то, чтобы было сытно.</p>
       </article>
     </div>
   </section>
@@ -371,125 +347,136 @@
   <section id="menu" class="menu-section">
     <div class="section-head">
       <div>
-        <div class="eyebrow">Выбирай своё</div>
+        <div class="eyebrow">Выбирайте своё</div>
         <h2>Меню</h2>
       </div>
-      <p class="section-sub">Свежеприготовлено · прямо с огня</p>
+      <p class="section-sub">Приготовлено на огне и с душой</p>
     </div>
 
     <div class="menu-layout">
-      <aside class="menu-side">
-        <div class="menu-side-label">Категории</div>
-        <nav class="menu-side-cats" aria-label="Категории меню (быстрый выбор)">
-          <a class="side-cat" href="#menu" data-cat-jump="all">Всё меню <span>18</span></a>
-          <a class="side-cat" href="#menu" data-cat-jump="shawarma">Шаурма <span>05</span></a>
-          <a class="side-cat" href="#menu" data-cat-jump="grill">Мясо на мангале <span>08</span></a>
-          <a class="side-cat" href="#menu" data-cat-jump="snacks">Закуски <span>05</span></a>
-        </nav>
-        <div class="menu-side-note">Бесплатная доставка при заказе от 2000 ₽</div>
+      <aside class="menu-sidebar">
+        <div class="menu-sidebar-title">Категории</div>
+        <button class="cat active" type="button" data-category="all"><span class="cat-name">Всё меню</span><span class="cat-meta">18</span></button>
+        <button class="cat" type="button" data-category="shawarma"><span class="cat-name">Шаурма</span><span class="cat-meta">05</span></button>
+        <button class="cat" type="button" data-category="grill"><span class="cat-name">Мангал</span><span class="cat-meta">08</span></button>
+        <button class="cat" type="button" data-category="snacks"><span class="cat-name">Закуски</span><span class="cat-meta">05</span></button>
+        <button class="cat cat-fav" id="favToggle" type="button" aria-pressed="false"><span class="cat-name">Избранное</span><span class="cat-meta" id="favCount">0</span></button>
       </aside>
 
       <div class="menu-main">
-        <div class="menu-toolbar">
-          <nav class="categories" aria-label="Категории меню">
-            <button class="cat active" type="button" data-category="all">Всё меню</button>
-            <button class="cat" type="button" data-category="shawarma">1 · Шаурма</button>
-            <button class="cat" type="button" data-category="grill">2 · Мясо на мангале</button>
-            <button class="cat" type="button" data-category="snacks">3 · Закуски</button>
-          </nav>
-          <button class="fav-toggle" id="favToggle" type="button" aria-pressed="false">
-            <span class="heart" aria-hidden="true">♥</span> Избранное <span class="fav-count" id="favCount">0</span>
-          </button>
-        </div>
-
         <div class="menu-grid" id="menuGrid"></div>
-        <noscript><p class="empty">Для меню и корзины нужен JavaScript. Включите его в настройках браузера.</p></noscript>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-section">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">О месте</div>
+        <h2>На огне —<br><span class="accent-word">по‑настоящему</span></h2>
+      </div>
+    </div>
+    <div class="about-layout">
+      <p class="about-lead">«На мангале» — место, где мясо готовят на настоящем огне, а шаурму собирают щедро и по делу. Без лишнего пафоса, зато с характером, жаром и уважением к голодному человеку.</p>
+      <div class="about-points">
+        <div class="about-point"><span class="about-point-mark" aria-hidden="true">01</span><div><h3>Живой огонь</h3><p>Готовим на углях — с дымком, корочкой и настоящим вкусом.</p></div></div>
+        <div class="about-point"><span class="about-point-mark" aria-hidden="true">02</span><div><h3>Честная порция</h3><p>Собираем так, чтобы было сытно, вкусно и без лишних слов.</p></div></div>
+        <div class="about-point"><span class="about-point-mark" aria-hidden="true">03</span><div><h3>Быстро и горячо</h3><p>Собираем заказ быстро и привозим горячим — прямо к вашему столу.</p></div></div>
       </div>
     </div>
   </section>
 </main>
 
-<footer id="contacts">
-  <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-col">
-        <div class="brand">
-          <div class="brand-mark" aria-hidden="true">♨</div>
-          <div>
-            <div class="brand-name">На мангале</div>
-            <div class="brand-sub">ЖАРИМ С ХАРАКТЕРОМ</div>
-          </div>
+<footer class="site-footer" id="contacts">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">♨</div>
+        <div>
+          <div class="brand-name">На мангале</div>
+          <div class="brand-sub">Шашлык и шаурма на огне</div>
         </div>
-        <p>Горячая еда, приготовленная с душой и на настоящем огне.</p>
       </div>
-
+      <p class="footer-tagline">Готовим на огне. Доставляем с характером.</p>
+    </div>
+    <div class="footer-cols">
       <div class="footer-col">
-        <div class="footer-title">Контакты</div>
-        <p>
-          Телефон: <a href="tel:+70000000000">+7 (000) 000-00-00</a><br>
-          Поддержка: ежедневно<br>
-          Адрес: добавим перед запуском
-        </p>
+        <p class="footer-head">Меню</p>
+        <a class="footer-link" href="#menu" data-cat-jump="shawarma">Шаурма</a>
+        <a class="footer-link" href="#menu" data-cat-jump="grill">Мангал</a>
+        <a class="footer-link" href="#menu" data-cat-jump="snacks">Закуски</a>
       </div>
-
       <div class="footer-col">
-        <div class="footer-title">Информация</div>
-        <p>
-          <button class="linklike" type="button" data-doc="delivery">Доставка и оплата</button><br>
-          <button class="linklike" type="button" data-doc="privacy">Политика конфиденциальности</button><br>
-          <button class="linklike" type="button" data-doc="offer">Публичная оферта</button>
-        </p>
+        <p class="footer-head">Контакты</p>
+        <a class="footer-link" href="tel:+70000000000">+7 (000) 000-00-00</a>
+        <span class="footer-text">Ежедневно: 10:00 — 22:00</span>
+        <span class="footer-text">г. Ростов‑на‑Дону</span>
+      </div>
+      <div class="footer-col">
+        <p class="footer-head">Заказ</p>
+        <span class="footer-text">Бесплатная доставка от 2000 ₽</span>
+        <span class="footer-text">Самовывоз из точки</span>
       </div>
     </div>
-
-    <div class="legal">
-      Демонстрационный макет. Контактные данные, адрес, юридические документы, условия доставки и оплаты необходимо заполнить и проверить перед публикацией. Цены указаны согласно предоставленному заданию и требуют подтверждения владельцем заведения.
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 На мангале</span>
+    <div class="footer-bottom-links">
+      <button class="footer-link-btn" type="button" data-doc="delivery">Доставка и оплата</button>
+      <button class="footer-link-btn" type="button" data-doc="privacy">Политика конфиденциальности</button>
+      <button class="footer-link-btn" type="button" data-doc="offer">Публичная оферта</button>
     </div>
   </div>
 </footer>
 
+</div>
 
-
-<div class="drawer-backdrop" id="drawerBackdrop"></div>
-
-<aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartDrawerTitle" aria-hidden="true" tabindex="-1">
+<!-- Корзина -->
+<div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+<aside class="drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="cartDrawerTitle">
   <div class="drawer-head">
     <div>
-      <div class="drawer-kicker">Ваш заказ</div>
+      <div class="drawer-eyebrow">Ваш заказ</div>
       <h2 id="cartDrawerTitle">Корзина</h2>
     </div>
     <button class="drawer-close" id="cartClose" type="button" aria-label="Закрыть корзину">✕</button>
   </div>
   <div class="drawer-body">
-    <p class="drawer-empty" id="cartEmpty">Пока пусто. Добавь что-нибудь с огня.</p>
+    <div class="delivery-meter" id="deliveryMeter">
+      <p class="delivery-meter-text" id="deliveryText">Бесплатная доставка от 2000 ₽</p>
+      <div class="delivery-meter-track" aria-hidden="true"><span class="delivery-meter-bar" id="deliveryBar"></span></div>
+    </div>
     <ul class="drawer-list" id="cartList"></ul>
+    <div class="drawer-empty" id="cartEmpty">
+      <div class="drawer-empty-mark" aria-hidden="true">♨</div>
+      <p class="drawer-empty-title">Пока пусто</p>
+      <p class="drawer-empty-text">Добавьте что-нибудь с мангала — соберём заказ горячим.</p>
+    </div>
   </div>
   <div class="drawer-foot">
-    <div class="delivery-meter" id="deliveryMeter">
-      <div class="delivery-meter-text" id="deliveryText">До бесплатной доставки — 2000 ₽</div>
-      <div class="delivery-bar" aria-hidden="true"><span id="deliveryBar"></span></div>
+    <div class="drawer-total-row">
+      <span>Итого</span>
+      <strong id="drawerTotal">0 ₽</strong>
     </div>
-    <div class="drawer-total"><span>Итого</span><strong id="drawerTotal">0 ₽</strong></div>
-    <button class="checkout" id="checkout" type="button" disabled>Перейти к оформлению</button>
-    <p class="drawer-note">Демо-режим: оплата и оформление заказа подключаются отдельно.</p>
+    <button class="drawer-checkout" id="checkout" type="button">Оформить заказ</button>
+    <p class="drawer-note">Оплата и подтверждение — следующим шагом.</p>
   </div>
 </aside>
 
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- Модалка документов -->
 <dialog class="doc-dialog" id="docDialog" aria-labelledby="docTitle">
-  <div class="doc-head">
-    <div>
-      <div class="doc-kicker">Информация</div>
+  <div class="doc-dialog-inner">
+    <div class="doc-dialog-head">
       <h2 id="docTitle">Документ</h2>
+      <button class="drawer-close" id="docClose" type="button" aria-label="Закрыть">✕</button>
     </div>
-    <button class="doc-close" id="docClose" type="button" aria-label="Закрыть документ">✕</button>
+    <div class="doc-dialog-body" id="docBody"></div>
   </div>
-  <div class="doc-body" id="docBody"></div>
-  <p class="doc-note">Демо-текст. Замените на актуальные документы и реквизиты перед публикацией.</p>
 </dialog>
 
-<div class="toast" id="toast" role="status" aria-live="polite">Добавлено в корзину</div>
-</div>
-
-<script src="script.js" defer></script>
+<script src="script.js"></script>
 </body>
 </html>
+
