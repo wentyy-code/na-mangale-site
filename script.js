@@ -1,44 +1,44 @@
-/* На мангале — меню, корзина, избранное и переключение стилей. */
+/* ╨Э╨░ ╨╝╨░╨╜╨│╨░╨╗╨╡ тАФ ╨╝╨╡╨╜╤О, ╨║╨╛╤А╨╖╨╕╨╜╨░, ╨╕╨╖╨▒╤А╨░╨╜╨╜╨╛╨╡ ╨╕ ╨┐╨╡╤А╨╡╨║╨╗╤О╤З╨╡╨╜╨╕╨╡ ╤Б╤В╨╕╨╗╨╡╨╣. */
 
 const products = [
-  { id: "sh1", name: "Шаурма с курицей", price: 300, cat: "shawarma", unit: "", keys: "курица куриная люляша мясо" },
-  { id: "sh2", name: "Шаурма со свининой", price: 300, cat: "shawarma", unit: "", keys: "свинина свиная люляша мясо" },
-  { id: "sh3", name: "Мега-шаурма с курицей", price: 550, cat: "shawarma", unit: "", keys: "курица куриная большая люляша" },
-  { id: "sh4", name: "Хот-дог с люляшой (2 сосиски)", price: 250, cat: "shawarma", unit: "", keys: "сосиски хот-дог люляша" },
-  { id: "sh5", name: "Шаурма с говяжьей котлетой", price: 300, cat: "shawarma", unit: "", keys: "говядина говяжья люляша" },
+  { id: "sh1", name: "╨и╨░╤Г╤А╨╝╨░ ╤Б ╨║╤Г╤А╨╕╤Ж╨╡╨╣", price: 300, cat: "shawarma", unit: "", keys: "╨║╤Г╤А╨╕╤Ж╨░ ╨║╤Г╤А╨╕╨╜╨░╤П ╨╗╤О╨╗╤П╤И╨░ ╨╝╤П╤Б╨╛" },
+  { id: "sh2", name: "╨и╨░╤Г╤А╨╝╨░ ╤Б╨╛ ╤Б╨▓╨╕╨╜╨╕╨╜╨╛╨╣", price: 300, cat: "shawarma", unit: "", keys: "╤Б╨▓╨╕╨╜╨╕╨╜╨░ ╤Б╨▓╨╕╨╜╨░╤П ╨╗╤О╨╗╤П╤И╨░ ╨╝╤П╤Б╨╛" },
+  { id: "sh3", name: "╨Ь╨╡╨│╨░-╤И╨░╤Г╤А╨╝╨░ ╤Б ╨║╤Г╤А╨╕╤Ж╨╡╨╣", price: 550, cat: "shawarma", unit: "", keys: "╨║╤Г╤А╨╕╤Ж╨░ ╨║╤Г╤А╨╕╨╜╨░╤П ╨▒╨╛╨╗╤М╤И╨░╤П ╨╗╤О╨╗╤П╤И╨░" },
+  { id: "sh4", name: "╨е╨╛╤В-╨┤╨╛╨│ ╤Б ╨╗╤О╨╗╤П╤И╨╛╨╣ (2 ╤Б╨╛╤Б╨╕╤Б╨║╨╕)", price: 250, cat: "shawarma", unit: "", keys: "╤Б╨╛╤Б╨╕╤Б╨║╨╕ ╤Е╨╛╤В-╨┤╨╛╨│ ╨╗╤О╨╗╤П╤И╨░" },
+  { id: "sh5", name: "╨и╨░╤Г╤А╨╝╨░ ╤Б ╨│╨╛╨▓╤П╨╢╤М╨╡╨╣ ╨║╨╛╤В╨╗╨╡╤В╨╛╨╣", price: 300, cat: "shawarma", unit: "", keys: "╨│╨╛╨▓╤П╨┤╨╕╨╜╨░ ╨│╨╛╨▓╤П╨╢╤М╤П ╨╗╤О╨╗╤П╤И╨░" },
 
-  { id: "gr1", name: "Шашлык куриный", price: 200, cat: "grill", unit: "за 100 г", keys: "свинина свиной шашлык мясо мангал" },
-  { id: "gr2", name: "Шашлык из свиного шеи", price: 250, cat: "grill", unit: "за 100 г", keys: "свинина шея шашлык мясо" },
-  { id: "gr3", name: "Шашлык в клире из свиной грудинки", price: 1400, cat: "grill", unit: "", keys: "свинина грудинка клир шашлык" },
-  { id: "gr4", name: "Шашлык в клире из свиного шеи", price: 1600, cat: "grill", unit: "", keys: "свинина шея клир шашлык" },
-  { id: "gr5", name: "Курица в банке (4 шт.)", price: 350, cat: "grill", unit: "", keys: "курица куриная банка" },
-  { id: "gr6", name: "Шашлык из курицы", price: 200, cat: "grill", unit: "за 100 г", keys: "курица куриная шашлык мясо" },
-  { id: "gr7", name: "Стейк из свинины", price: 200, cat: "grill", unit: "за 100 г", keys: "свинина стейк мясо" },
-  { id: "gr8", name: "Шашлык кебаб", price: 200, cat: "grill", unit: "за 100 г", keys: "свинина кебаб мясо" },
+  { id: "gr1", name: "╨и╨░╤И╨╗╤Л╨║ ╨║╤Г╤А╨╕╨╜╤Л╨╣", price: 200, cat: "grill", unit: "╨╖╨░ 100 ╨│", keys: "╤Б╨▓╨╕╨╜╨╕╨╜╨░ ╤Б╨▓╨╕╨╜╨╛╨╣ ╤И╨░╤И╨╗╤Л╨║ ╨╝╤П╤Б╨╛ ╨╝╨░╨╜╨│╨░╨╗" },
+  { id: "gr2", name: "╨и╨░╤И╨╗╤Л╨║ ╨╕╨╖ ╤Б╨▓╨╕╨╜╨╛╨│╨╛ ╤И╨╡╨╕", price: 250, cat: "grill", unit: "╨╖╨░ 100 ╨│", keys: "╤Б╨▓╨╕╨╜╨╕╨╜╨░ ╤И╨╡╤П ╤И╨░╤И╨╗╤Л╨║ ╨╝╤П╤Б╨╛" },
+  { id: "gr3", name: "╨и╨░╤И╨╗╤Л╨║ ╨▓ ╨║╨╗╨╕╤А╨╡ ╨╕╨╖ ╤Б╨▓╨╕╨╜╨╛╨╣ ╨│╤А╤Г╨┤╨╕╨╜╨║╨╕", price: 1400, cat: "grill", unit: "", keys: "╤Б╨▓╨╕╨╜╨╕╨╜╨░ ╨│╤А╤Г╨┤╨╕╨╜╨║╨░ ╨║╨╗╨╕╤А ╤И╨░╤И╨╗╤Л╨║" },
+  { id: "gr4", name: "╨и╨░╤И╨╗╤Л╨║ ╨▓ ╨║╨╗╨╕╤А╨╡ ╨╕╨╖ ╤Б╨▓╨╕╨╜╨╛╨│╨╛ ╤И╨╡╨╕", price: 1600, cat: "grill", unit: "", keys: "╤Б╨▓╨╕╨╜╨╕╨╜╨░ ╤И╨╡╤П ╨║╨╗╨╕╤А ╤И╨░╤И╨╗╤Л╨║" },
+  { id: "gr5", name: "╨Ъ╤Г╤А╨╕╤Ж╨░ ╨▓ ╨▒╨░╨╜╨║╨╡ (4 ╤И╤В.)", price: 350, cat: "grill", unit: "", keys: "╨║╤Г╤А╨╕╤Ж╨░ ╨║╤Г╤А╨╕╨╜╨░╤П ╨▒╨░╨╜╨║╨░" },
+  { id: "gr6", name: "╨и╨░╤И╨╗╤Л╨║ ╨╕╨╖ ╨║╤Г╤А╨╕╤Ж╤Л", price: 200, cat: "grill", unit: "╨╖╨░ 100 ╨│", keys: "╨║╤Г╤А╨╕╤Ж╨░ ╨║╤Г╤А╨╕╨╜╨░╤П ╤И╨░╤И╨╗╤Л╨║ ╨╝╤П╤Б╨╛" },
+  { id: "gr7", name: "╨б╤В╨╡╨╣╨║ ╨╕╨╖ ╤Б╨▓╨╕╨╜╨╕╨╜╤Л", price: 200, cat: "grill", unit: "╨╖╨░ 100 ╨│", keys: "╤Б╨▓╨╕╨╜╨╕╨╜╨░ ╤Б╤В╨╡╨╣╨║ ╨╝╤П╤Б╨╛" },
+  { id: "gr8", name: "╨и╨░╤И╨╗╤Л╨║ ╨║╨╡╨▒╨░╨▒", price: 200, cat: "grill", unit: "╨╖╨░ 100 ╨│", keys: "╤Б╨▓╨╕╨╜╨╕╨╜╨░ ╨║╨╡╨▒╨░╨▒ ╨╝╤П╤Б╨╛" },
 
-  { id: "sn1", name: "Картошка фри", price: 230, cat: "snacks", unit: "порция", keys: "картофель фри картошка" },
-  { id: "sn2", name: "Наггетсы (7 шт.)", price: 250, cat: "snacks", unit: "", keys: "курица наггетсы" },
-  { id: "sn3", name: "Сырные шарики с кетчупом", price: 320, cat: "snacks", unit: "", keys: "сыр кетчуп" },
-  { id: "sn4", name: "Луковые кольца", price: 250, cat: "snacks", unit: "", keys: "лук кольца" },
-  { id: "sn5", name: "Луковый салат", price: 250, cat: "snacks", unit: "", keys: "лук салат" }
+  { id: "sn1", name: "╨Ъ╨░╤А╤В╨╛╤И╨║╨░ ╤Д╤А╨╕", price: 230, cat: "snacks", unit: "╨┐╨╛╤А╤Ж╨╕╤П", keys: "╨║╨░╤А╤В╨╛╤Д╨╡╨╗╤М ╤Д╤А╨╕ ╨║╨░╤А╤В╨╛╤И╨║╨░" },
+  { id: "sn2", name: "╨Э╨░╨│╨│╨╡╤В╤Б╤Л (7 ╤И╤В.)", price: 250, cat: "snacks", unit: "", keys: "╨║╤Г╤А╨╕╤Ж╨░ ╨╜╨░╨│╨│╨╡╤В╤Б╤Л" },
+  { id: "sn3", name: "╨б╤Л╤А╨╜╤Л╨╡ ╤И╨░╤А╨╕╨║╨╕ ╤Б ╨║╨╡╤В╤З╤Г╨┐╨╛╨╝", price: 320, cat: "snacks", unit: "", keys: "╤Б╤Л╤А ╨║╨╡╤В╤З╤Г╨┐" },
+  { id: "sn4", name: "╨Ы╤Г╨║╨╛╨▓╤Л╨╡ ╨║╨╛╨╗╤М╤Ж╨░", price: 250, cat: "snacks", unit: "", keys: "╨╗╤Г╨║ ╨║╨╛╨╗╤М╤Ж╨░" },
+  { id: "sn5", name: "╨Ы╤Г╨║╨╛╨▓╤Л╨╣ ╤Б╨░╨╗╨░╤В", price: 250, cat: "snacks", unit: "", keys: "╨╗╤Г╨║ ╤Б╨░╨╗╨░╤В" }
 ];
 
-const categoryNames = { shawarma: "Шаурма", grill: "Мясо на мангале", snacks: "Закуски" };
+const categoryNames = { shawarma: "╨и╨░╤Г╤А╨╝╨░", grill: "╨Ь╤П╤Б╨╛ ╨╜╨░ ╨╝╨░╨╜╨│╨░╨╗╨╡", snacks: "╨Ч╨░╨║╤Г╤Б╨║╨╕" };
 const categoryOrder = ["shawarma", "grill", "snacks"];
 const byId = Object.fromEntries(products.map(p => [p.id, p]));
 
 const promos = [
-  ["Бесплатная доставка от 2000 ₽", "Соберите большой заказ — доставим быстро и горячим."],
-  ["Мясо на углях", "Готовим шашлык — сочный, дымный и прямо с мангала."],
-  ["Горячая подача", "Добавьте любимые закуски к мясу на мангале."],
-  ["Заказ за пару минут", "Соберите заказ и выберите что-то вкусное в пару кликов."]
+  ["╨С╨╡╤Б╨┐╨╗╨░╤В╨╜╨░╤П ╨┤╨╛╤Б╤В╨░╨▓╨║╨░ ╨╛╤В 2000 тВ╜", "╨б╨╛╨▒╨╡╤А╨╕╤В╨╡ ╨▒╨╛╨╗╤М╤И╨╛╨╣ ╨╖╨░╨║╨░╨╖ тАФ ╨┤╨╛╤Б╤В╨░╨▓╨╕╨╝ ╨▒╤Л╤Б╤В╤А╨╛ ╨╕ ╨│╨╛╤А╤П╤З╨╕╨╝."],
+  ["╨Ь╤П╤Б╨╛ ╨╜╨░ ╤Г╨│╨╗╤П╤Е", "╨У╨╛╤В╨╛╨▓╨╕╨╝ ╤И╨░╤И╨╗╤Л╨║ тАФ ╤Б╨╛╤З╨╜╤Л╨╣, ╨┤╤Л╨╝╨╜╤Л╨╣ ╨╕ ╨┐╤А╤П╨╝╨╛ ╤Б ╨╝╨░╨╜╨│╨░╨╗╨░."],
+  ["╨У╨╛╤А╤П╤З╨░╤П ╨┐╨╛╨┤╨░╤З╨░", "╨Ф╨╛╨▒╨░╨▓╤М╤В╨╡ ╨╗╤О╨▒╨╕╨╝╤Л╨╡ ╨╖╨░╨║╤Г╤Б╨║╨╕ ╨║ ╨╝╤П╤Б╤Г ╨╜╨░ ╨╝╨░╨╜╨│╨░╨╗╨╡."],
+  ["╨Ч╨░╨║╨░╨╖ ╨╖╨░ ╨┐╨░╤А╤Г ╨╝╨╕╨╜╤Г╤В", "╨б╨╛╨▒╨╡╤А╨╕╤В╨╡ ╨╖╨░╨║╨░╨╖ ╨╕ ╨▓╤Л╨▒╨╡╤А╨╕╤В╨╡ ╤З╤В╨╛-╤В╨╛ ╨▓╨║╤Г╤Б╨╜╨╛╨╡ ╨▓ ╨┐╨░╤А╤Г ╨║╨╗╨╕╨║╨╛╨▓."]
 ];
 
 const THEMES = {
-  balans: { file: "style-balans.css", title: "Баланс", color: "#11100f" },
-  neon: { file: "style-neon.css", title: "Ночной неон", color: "#0d0705" },
-  kraft: { file: "style-kraft.css", title: "Крафт", color: "#efe3c8" },
-  indigo: { file: "style-indigo.css", title: "Индиго", color: "#0f1522" }
+  balans: { file: "style-balans.css", title: "╨С╨░╨╗╨░╨╜╤Б", color: "#11100f" },
+  neon: { file: "style-neon.css", title: "╨Э╨╛╤З╨╜╨╛╨╣ ╨╜╨╡╨╛╨╜", color: "#0d0705" },
+  kraft: { file: "style-kraft.css", title: "╨Ъ╤А╨░╤Д╤В", color: "#efe3c8" },
+  indigo: { file: "style-indigo.css", title: "╨Ш╨╜╨┤╨╕╨│╨╛", color: "#0f1522" }
 };
 
 const STORAGE = {
@@ -69,7 +69,7 @@ function writeStorage(key, value) {
 }
 
 function money(value) {
-  return value.toLocaleString("ru-RU") + " ₽";
+  return value.toLocaleString("ru-RU") + " тВ╜";
 }
 
 function plural(count, one, few, many) {
@@ -83,8 +83,8 @@ function plural(count, one, few, many) {
 function normalize(value) {
   return String(value)
     .toLowerCase()
-    .replace(/ё/g, "е")
-    .replace(/[^a-zа-я0-9]+/g, " ")
+    .replace(/╤С/g, "╨╡")
+    .replace(/[^a-z╨░-╤П0-9]+/g, " ")
     .trim();
 }
 
@@ -144,9 +144,9 @@ function renderFavouritesCount() {
 function setFavouriteButton(button, active, name) {
   button.classList.toggle("is-fav", active);
   button.setAttribute("aria-pressed", String(active));
-  button.setAttribute("aria-label", (active ? "Убрать из избранного: " : "В избранное: ") + name);
+  button.setAttribute("aria-label", (active ? "╨г╨▒╤А╨░╤В╤М ╨╕╨╖ ╨╕╨╖╨▒╤А╨░╨╜╨╜╨╛╨│╨╛: " : "╨Т ╨╕╨╖╨▒╤А╨░╨╜╨╜╨╛╨╡: ") + name);
   const icon = button.querySelector("span");
-  if (icon) icon.textContent = active ? "♥" : "♡";
+  if (icon) icon.textContent = active ? "тЩе" : "тЩб";
 }
 
 function render() {
@@ -161,8 +161,8 @@ function render() {
 
   if (!list.length) {
     const message = favouritesOnly
-      ? "В избранном пока пусто — добавьте блюдо из меню."
-      : "Ничего не найдено. Попробуйте другой запрос.";
+      ? "╨Т ╨╕╨╖╨▒╤А╨░╨╜╨╜╨╛╨╝ ╨┐╨╛╨║╨░ ╨┐╤Г╤Б╤В╨╛ тАФ ╨┤╨╛╨▒╨░╨▓╤М╤В╨╡ ╨▒╨╗╤О╨┤╨╛ ╨╕╨╖ ╨╝╨╡╨╜╤О."
+      : "╨Э╨╕╤З╨╡╨│╨╛ ╨╜╨╡ ╨╜╨░╨╣╨┤╨╡╨╜╨╛. ╨Я╨╛╨┐╤А╨╛╨▒╤Г╨╣╤В╨╡ ╨┤╤А╤Г╨│╨╛╨╣ ╨╖╨░╨┐╤А╨╛╤Б.";
     grid.innerHTML = `<div class="empty">${message}</div>`;
     return;
   }
@@ -177,7 +177,7 @@ function render() {
     const heading = document.createElement("div");
     heading.className = "menu-group-head";
     const countLabel = String(groupProducts.length).padStart(2, "0") + " " +
-      plural(groupProducts.length, "позиция", "позиции", "позиций").toUpperCase();
+      plural(groupProducts.length, "╨┐╨╛╨╖╨╕╤Ж╨╕╤П", "╨┐╨╛╨╖╨╕╤Ж╨╕╨╕", "╨┐╨╛╨╖╨╕╤Ж╨╕╨╣").toUpperCase();
     heading.innerHTML = `<h3>${categoryNames[key]}</h3><span>${countLabel}</span>`;
 
     const groupGrid = document.createElement("div");
@@ -192,16 +192,16 @@ function render() {
         <div class="dish-top">
           <div>
             <h3>${product.name}</h3>
-            <div class="unit">${product.unit || "подача прямо с мангала"}</div>
+            <div class="unit">${product.unit || "╨┐╨╛╨┤╨░╤З╨░ ╨┐╤А╤П╨╝╨╛ ╤Б ╨╝╨░╨╜╨│╨░╨╗╨░"}</div>
           </div>
           <button class="fav${active ? " is-fav" : ""}" type="button" data-id="${product.id}" aria-pressed="${active}"
-            aria-label="${active ? "Убрать из избранного: " : "В избранное: "}${product.name}">
-            <span aria-hidden="true">${active ? "♥" : "♡"}</span>
+            aria-label="${active ? "╨г╨▒╤А╨░╤В╤М ╨╕╨╖ ╨╕╨╖╨▒╤А╨░╨╜╨╜╨╛╨│╨╛: " : "╨Т ╨╕╨╖╨▒╤А╨░╨╜╨╜╨╛╨╡: "}${product.name}">
+            <span aria-hidden="true">${active ? "тЩе" : "тЩб"}</span>
           </button>
         </div>
         <div class="dish-bottom">
           <span class="price">${money(product.price)}</span>
-          <button class="add" type="button" data-add="${product.id}" aria-label="Добавить: ${product.name}">+ Добавить</button>
+          <button class="add" type="button" data-add="${product.id}" aria-label="╨Ф╨╛╨▒╨░╨▓╨╕╤В╤М: ${product.name}">+ ╨Ф╨╛╨▒╨░╨▓╨╕╤В╤М</button>
         </div>
       `;
 
@@ -230,7 +230,7 @@ function toggleFavourite(id) {
   renderFavouritesCount();
 
   if (favouritesOnly) render();
-  showToast(active ? `${product.name} — в избранном` : `${product.name} — убрано из избранного`);
+  showToast(active ? `${product.name} тАФ ╨▓ ╨╕╨╖╨▒╤А╨░╨╜╨╜╨╛╨╝` : `${product.name} тАФ ╤Г╨▒╤А╨░╨╜╨╛ ╨╕╨╖ ╨╕╨╖╨▒╤А╨░╨╜╨╜╨╛╨│╨╛`);
 }
 
 favToggle.addEventListener("click", () => {
@@ -294,9 +294,9 @@ function renderCart() {
     const qtyWrap = document.createElement("div");
     qtyWrap.className = "qty";
     qtyWrap.innerHTML = `
-      <button type="button" data-act="dec" data-id="${product.id}" aria-label="Уменьшить: ${product.name}">−</button>
+      <button type="button" data-act="dec" data-id="${product.id}" aria-label="╨г╨╝╨╡╨╜╤М╤И╨╕╤В╤М: ${product.name}">тИТ</button>
       <span aria-live="polite">${qty}</span>
-      <button type="button" data-act="inc" data-id="${product.id}" aria-label="Увеличить: ${product.name}">+</button>
+      <button type="button" data-act="inc" data-id="${product.id}" aria-label="╨г╨▓╨╡╨╗╨╕╤З╨╕╤В╤М: ${product.name}">+</button>
     `;
 
     item.append(info, price, qtyWrap);
@@ -308,10 +308,10 @@ function renderCart() {
   deliveryBar.style.width = progress + "%";
   deliveryMeter.classList.toggle("is-free", total >= DELIVERY_FREE_FROM);
   deliveryText.textContent = total >= DELIVERY_FREE_FROM
-    ? "Доставка бесплатная — можно оформлять"
+    ? "╨Ф╨╛╤Б╤В╨░╨▓╨║╨░ ╨▒╨╡╤Б╨┐╨╗╨░╤В╨╜╨░╤П тАФ ╨╝╨╛╨╢╨╜╨╛ ╨╛╤Д╨╛╤А╨╝╨╗╤П╤В╤М"
     : total === 0
-      ? `Бесплатная доставка от ${money(DELIVERY_FREE_FROM)}`
-      : `До бесплатной доставки — ${money(remaining)}`;
+      ? `╨С╨╡╤Б╨┐╨╗╨░╤В╨╜╨░╤П ╨┤╨╛╤Б╤В╨░╨▓╨║╨░ ╨╛╤В ${money(DELIVERY_FREE_FROM)}`
+      : `╨Ф╨╛ ╨▒╨╡╤Б╨┐╨╗╨░╤В╨╜╨╛╨╣ ╨┤╨╛╤Б╤В╨░╨▓╨║╨╕ тАФ ${money(remaining)}`;
 }
 
 function addToCart(product) {
@@ -323,7 +323,7 @@ function addToCart(product) {
   void cartButton.offsetWidth;
   cartButton.classList.add("bump");
 
-  showToast(`${product.name} — добавлено`);
+  showToast(`${product.name} тАФ ╨┤╨╛╨▒╨░╨▓╨╗╨╡╨╜╨╛`);
 }
 
 function changeQty(id, delta) {
@@ -396,7 +396,7 @@ document.getElementById("cartClose").addEventListener("click", closeCart);
 drawerBackdrop.addEventListener("click", closeCart);
 
 checkoutButton.addEventListener("click", () => {
-  showToast("Оформление заказа подключим позже — это демо.");
+  showToast("╨Ю╤Д╨╛╤А╨╝╨╗╨╡╨╜╨╕╨╡ ╨╖╨░╨║╨░╨╖╨░ ╨┐╨╛╨┤╨║╨╗╤О╤З╨╕╨╝ ╨┐╨╛╨╖╨╢╨╡ тАФ ╤Н╤В╨╛ ╨┤╨╡╨╝╨╛.");
 });
 
 let toastTimer = null;
@@ -480,7 +480,7 @@ function applyTheme(key, persist) {
   document.documentElement.dataset.theme = key;
   document.body.dataset.theme = key;
   themeColor.setAttribute("content", theme.color);
-  document.title = `На мангале — ${theme.title}`;
+  document.title = `╨Э╨░ ╨╝╨░╨╜╨│╨░╨╗╨╡ тАФ ${theme.title}`;
 
   document.querySelectorAll(".theme-button[data-theme]").forEach(button => {
     const active = button.dataset.theme === key;
@@ -530,30 +530,30 @@ setInterval(() => {
 
 const documents = {
   delivery: {
-    title: "Доставка и оплата",
+    title: "╨Ф╨╛╤Б╤В╨░╨▓╨║╨░ ╨╕ ╨╛╨┐╨╗╨░╤В╨░",
     html: `
-      <p>Бесплатная доставка по городу — при заказе от 2000 ₽. Стоимость доставки при меньшей сумме уточняйте у оператора.</p>
+      <p>╨С╨╡╤Б╨┐╨╗╨░╤В╨╜╨░╤П ╨┤╨╛╤Б╤В╨░╨▓╨║╨░ ╨┐╨╛ ╨│╨╛╤А╨╛╨┤╤Г тАФ ╨┐╤А╨╕ ╨╖╨░╨║╨░╨╖╨╡ ╨╛╤В 2000 тВ╜. ╨б╤В╨╛╨╕╨╝╨╛╤Б╤В╤М ╨┤╨╛╤Б╤В╨░╨▓╨║╨╕ ╨┐╤А╨╕ ╨╝╨╡╨╜╤М╤И╨╡╨╣ ╤Б╤Г╨╝╨╝╨╡ ╤Г╤В╨╛╤З╨╜╤П╨╣╤В╨╡ ╤Г ╨╛╨┐╨╡╤А╨░╤В╨╛╤А╨░.</p>
       <ul>
-        <li>Среднее время доставки — 25–40 минут.</li>
-        <li>Оплата возможна онлайн, картой курьеру или наличными.</li>
-        <li>Заказ доставим в тёплом термопакете по возможности.</li>
+        <li>╨б╤А╨╡╨┤╨╜╨╡╨╡ ╨▓╤А╨╡╨╝╤П ╨┤╨╛╤Б╤В╨░╨▓╨║╨╕ тАФ 25тАУ40 ╨╝╨╕╨╜╤Г╤В.</li>
+        <li>╨Ю╨┐╨╗╨░╤В╨░ ╨▓╨╛╨╖╨╝╨╛╨╢╨╜╨░ ╨╛╨╜╨╗╨░╨╣╨╜, ╨║╨░╤А╤В╨╛╨╣ ╨║╤Г╤А╤М╨╡╤А╤Г ╨╕╨╗╨╕ ╨╜╨░╨╗╨╕╤З╨╜╤Л╨╝╨╕.</li>
+        <li>╨Ч╨░╨║╨░╨╖ ╨┤╨╛╤Б╤В╨░╨▓╨╕╨╝ ╨▓ ╤В╤С╨┐╨╗╨╛╨╝ ╤В╨╡╤А╨╝╨╛╨┐╨░╨║╨╡╤В╨╡ ╨┐╨╛ ╨▓╨╛╨╖╨╝╨╛╨╢╨╜╨╛╤Б╤В╨╕.</li>
       </ul>
-      <h3>Самовывоз</h3>
-      <p>Заказать можно по телефону или здесь на сайте: соберите заказ, уточните адрес и удобное время.</p>
+      <h3>╨б╨░╨╝╨╛╨▓╤Л╨▓╨╛╨╖</h3>
+      <p>╨Ч╨░╨║╨░╨╖╨░╤В╤М ╨╝╨╛╨╢╨╜╨╛ ╨┐╨╛ ╤В╨╡╨╗╨╡╤Д╨╛╨╜╤Г ╨╕╨╗╨╕ ╨╖╨┤╨╡╤Б╤М ╨╜╨░ ╤Б╨░╨╣╤В╨╡: ╤Б╨╛╨▒╨╡╤А╨╕╤В╨╡ ╨╖╨░╨║╨░╨╖, ╤Г╤В╨╛╤З╨╜╨╕╤В╨╡ ╨░╨┤╤А╨╡╤Б ╨╕ ╤Г╨┤╨╛╨▒╨╜╨╛╨╡ ╨▓╤А╨╡╨╝╤П.</p>
     `
   },
   privacy: {
-    title: "Политика конфиденциальности",
+    title: "╨Я╨╛╨╗╨╕╤В╨╕╨║╨░ ╨║╨╛╨╜╤Д╨╕╨┤╨╡╨╜╤Ж╨╕╨░╨╗╤М╨╜╨╛╤Б╤В╨╕",
     html: `
-      <p>Мы обрабатываем контактные данные только для оформления заказа и связи по заказу: имя, телефон, адрес и комментарий.</p>
-      <p>Данные используются только для обработки заказа. Мы не передаём их третьим лицам, кроме служб доставки по необходимости.</p>
+      <p>╨Ь╤Л ╨╛╨▒╤А╨░╨▒╨░╤В╤Л╨▓╨░╨╡╨╝ ╨║╨╛╨╜╤В╨░╨║╤В╨╜╤Л╨╡ ╨┤╨░╨╜╨╜╤Л╨╡ ╤В╨╛╨╗╤М╨║╨╛ ╨┤╨╗╤П ╨╛╤Д╨╛╤А╨╝╨╗╨╡╨╜╨╕╤П ╨╖╨░╨║╨░╨╖╨░ ╨╕ ╤Б╨▓╤П╨╖╨╕ ╨┐╨╛ ╨╖╨░╨║╨░╨╖╤Г: ╨╕╨╝╤П, ╤В╨╡╨╗╨╡╤Д╨╛╨╜, ╨░╨┤╤А╨╡╤Б ╨╕ ╨║╨╛╨╝╨╝╨╡╨╜╤В╨░╤А╨╕╨╣.</p>
+      <p>╨Ф╨░╨╜╨╜╤Л╨╡ ╨╕╤Б╨┐╨╛╨╗╤М╨╖╤Г╤О╤В╤Б╤П ╤В╨╛╨╗╤М╨║╨╛ ╨┤╨╗╤П ╨╛╨▒╤А╨░╨▒╨╛╤В╨║╨╕ ╨╖╨░╨║╨░╨╖╨░. ╨Ь╤Л ╨╜╨╡ ╨┐╨╡╤А╨╡╨┤╨░╤С╨╝ ╨╕╤Е ╤В╤А╨╡╤В╤М╨╕╨╝ ╨╗╨╕╤Ж╨░╨╝, ╨║╤А╨╛╨╝╨╡ ╤Б╨╗╤Г╨╢╨▒ ╨┤╨╛╤Б╤В╨░╨▓╨║╨╕ ╨┐╨╛ ╨╜╨╡╨╛╨▒╤Е╨╛╨┤╨╕╨╝╨╛╤Б╤В╨╕.</p>
     `
   },
   offer: {
-    title: "Публичная оферта",
+    title: "╨Я╤Г╨▒╨╗╨╕╤З╨╜╨░╤П ╨╛╤Д╨╡╤А╤В╨░",
     html: `
-      <p>Оформляя заказ, вы подтверждаете согласие с условиями доставки и оплаты, указанными на сайте.</p>
-      <p>Меню и цены на сайте носят информационный характер и могут уточняться оператором при подтверждении заказа.</p>
+      <p>╨Ю╤Д╨╛╤А╨╝╨╗╤П╤П ╨╖╨░╨║╨░╨╖, ╨▓╤Л ╨┐╨╛╨┤╤В╨▓╨╡╤А╨╢╨┤╨░╨╡╤В╨╡ ╤Б╨╛╨│╨╗╨░╤Б╨╕╨╡ ╤Б ╤Г╤Б╨╗╨╛╨▓╨╕╤П╨╝╨╕ ╨┤╨╛╤Б╤В╨░╨▓╨║╨╕ ╨╕ ╨╛╨┐╨╗╨░╤В╤Л, ╤Г╨║╨░╨╖╨░╨╜╨╜╤Л╨╝╨╕ ╨╜╨░ ╤Б╨░╨╣╤В╨╡.</p>
+      <p>╨Ь╨╡╨╜╤О ╨╕ ╤Ж╨╡╨╜╤Л ╨╜╨░ ╤Б╨░╨╣╤В╨╡ ╨╜╨╛╤Б╤П╤В ╨╕╨╜╤Д╨╛╤А╨╝╨░╤Ж╨╕╨╛╨╜╨╜╤Л╨╣ ╤Е╨░╤А╨░╨║╤В╨╡╤А ╨╕ ╨╝╨╛╨│╤Г╤В ╤Г╤В╨╛╤З╨╜╤П╤В╤М╤Б╤П ╨╛╨┐╨╡╤А╨░╤В╨╛╤А╨╛╨╝ ╨┐╤А╨╕ ╨┐╨╛╨┤╤В╨▓╨╡╤А╨╢╨┤╨╡╨╜╨╕╨╕ ╨╖╨░╨║╨░╨╖╨░.</p>
     `
   }
 };
