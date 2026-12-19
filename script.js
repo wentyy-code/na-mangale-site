@@ -1,4 +1,4 @@
-﻿/* На мангале — меню, корзина, избранное и переключение стилей. */
+/* На мангале — меню, корзина, избранное и переключение стилей. */
 
 const products = [
   { id: "sh1", name: "Шаурма с курицей", price: 300, cat: "shawarma", unit: "", keys: "курица куриная люляша мясо" },
@@ -35,8 +35,8 @@ const promos = [
 ];
 
 const THEMES = {
+  ugol: { file: "style-ugol.css", title: "Уголь", color: "#141210" },
   balans: { file: "style-balans.css", title: "Баланс", color: "#11100f" },
-  barber: { file: "style-barber.css", title: "Барбер", color: "#080809" },
   neon: { file: "style-neon.css", title: "Ночной неон", color: "#0d0705" },
   kraft: { file: "style-kraft.css", title: "Крафт", color: "#efe3c8" },
   indigo: { file: "style-indigo.css", title: "Индиго", color: "#0f1522" }
@@ -498,7 +498,7 @@ document.querySelectorAll(".theme-button").forEach(button => {
   button.addEventListener("click", () => applyTheme(button.dataset.theme, true));
 });
 
-let initialTheme = "barber";
+let initialTheme = "ugol";
 try {
   const saved = localStorage.getItem(STORAGE.theme);
   if (saved && THEMES[saved]) initialTheme = saved;

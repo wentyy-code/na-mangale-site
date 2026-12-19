@@ -1,9 +1,9 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="ru">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#080809" id="themeColor">
+<meta name="theme-color" content="#141210" id="themeColor">
 <title>На мангале — мясо на углях и шаурма</title>
 <meta name="description" content="На мангале — шаурма, мясо на мангале и закуски. Готовим на огне и с характером. Бесплатная доставка от 2000 ₽.">
 <meta property="og:type" content="website">
@@ -15,13 +15,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="common.css">`n<link id="themeStylesheet" rel="stylesheet" href="style-barber.css">
+<link rel="stylesheet" href="common.css">`n<link id="themeStylesheet" rel="stylesheet" href="style-ugol.css">
 <script>
 (function () {
   try {
     var files = {
+      "ugol": "style-ugol.css",
       "balans": "style-balans.css",
-      "barber": "style-barber.css",
       "neon": "style-neon.css",
       "kraft": "style-kraft.css",
       "indigo": "style-indigo.css"
@@ -77,8 +77,8 @@
   <nav class="theme-switcher" aria-label="Выбор стиля">
     <span class="theme-switcher-label">Стиль</span>
     <div class="theme-buttons">
+      <button class="theme-button active" type="button" data-theme="ugol" aria-pressed="true" title="Уголь — живой огонь, жар и дымок">Уголь</button>
       <button class="theme-button" type="button" data-theme="balans" aria-pressed="false" title="Баланс — тёплый тёмный">Баланс</button>
-      <button class="theme-button active" type="button" data-theme="barber" aria-pressed="true" title="Барбер — строгий премиальный, графит и беж">Барбер</button>
       <button class="theme-button" type="button" data-theme="neon" aria-pressed="false" title="Ночной неон — тёмный неон-бар">Ночной неон</button>
       <button class="theme-button" type="button" data-theme="kraft" aria-pressed="false" title="Крафт — тёплая бумага, штампы">Крафт</button>
       <button class="theme-button" type="button" data-theme="indigo" aria-pressed="false" title="Индиго — глубокий тихий премиум">Индиго</button>
